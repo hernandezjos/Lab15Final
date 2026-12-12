@@ -51,7 +51,7 @@ All other text entered is sent as a chat message.
 
 ## Files
 
-- `ChatServer.c` – Handles client connections, message broadcasting, and logging.
+- `ChatServer.c` – Controls client connections and logging.
 - `ChatClient.c` – Connects to the server and sends/receives messages.
 - `Makefile` – Compiles the programs.
 - `.gitignore` – gitignore file
