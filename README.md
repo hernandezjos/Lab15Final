@@ -41,6 +41,14 @@ Connect a client using the server's IP address:
 
 All other text entered is sent as a chat message.
 
+## Sample output
+
+![ChatServer test run](lab15-1.png)
+![ChatClient1 test run](lab15-2.png)
+![ChatClient2 test run](lab15-3.png)
+![Chat log test ouput](lab15-4.png)
+
+
 ## Files
 
 - `ChatServer.c` – Handles client connections, message broadcasting, and logging.
